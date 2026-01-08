@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Precios</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <form class="container" id="calculadoraForm">
+        <h1>🖨️ Calculadora de Precios 🖨️</h1>
+        
+        <div id="calculator">
+            <label for="number">Nº Carillas/Páginas</label>
+            <input id="number" type="text" placeholder="Ingrese el número de páginas">
+            <br><br>
+            
+            <select id="select3" name="select3">
+                <option>Doble Faz</option>
+                <option>Simple Faz</option>
+            </select>
+            <br><br>
+            
+            <div class="grid-container">
+                <div class="grid-cell">
+                    <select id="select1" class="select-impresion select-byn" name="select1" disabled>
+                        <option value="ByN">ByN</option>
+                    </select>
+                </div>
+                <div class="grid-cell">
+                    <input id="impresionesByN" type="text" readonly>
+                </div>
+                <div class="grid-cell"></div> 
+                <div class="grid-cell color-element">
+                    <select id="select1Color" class="select-impresion select-color" name="select1Color" disabled>
+                        <option value="COLOR">COLOR</option>
+                    </select>
+                </div>
+                <div class="grid-cell color-element">
+                    <input id="impresionesColor" type="text" readonly>
+                </div>
+            </div>
+
+            <div class="formato-container">
+                <label class="formato-label" for="formato">FORMATO:</label>
+                <div class="grid-container-formato">
+                    <div>
+                        <select id="formato" name="formato">
+                            <option value="A4">A4</option>
+                            <option value="A5">A5 (Bolsillo)</option>
+                            <option value="Apaisado">Apaisado</option>
+                        </select>
+                    </div>
+                    <div class="spacer"></div>
+                    <div>
+                        <select id="select2" name="select2">
+                            <option>ANILLADO</option>
+                            <option>SIN ANILLAR</option>
+                        </select>
+                    </div>
+                    <div>
+                        <input id="anillado" type="text" readonly>
+                    </div>
+                </div>
+            </div>
+
+            <div id="mensaje"></div>
+          
+            <div class="total-container">
+                <div class="total-box byn">
+                    <label>Total ByN</label>
+                    <input id="resultadoByN" type="text" readonly>
+                </div>
+                <div class="total-box color color-element">
+                    <label>Total COLOR</label>
+                    <input id="resultadoColor" type="text" readonly>
+                </div>
+            </div>
+
+            <input id="reset" type="button" value="🔄 Resetear">
+            <button type="button" id="copyButton">COPIAR</button>
+        </div>
+    </form>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
